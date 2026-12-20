@@ -1,0 +1,103 @@
+# ==========================================
+# Terraform
+# ==========================================
+
+# Terraform working directory
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Keep .terraform.lock.hcl committed
+
+# ==========================================
+# AWS Credentials and Secrets
+# ==========================================
+
+.aws/
+.aws-credentials
+credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# IDE and Editor Settings
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# Local Diagnostic and Generated Files
+# ==========================================
+
+provider-schema.json
+*.out
+
+# ================================================
+# Lab Evidence: Contains sensivitive info as well
+# ================================================
+
+evidence/
