@@ -16,7 +16,7 @@ resource "aws_cloudfront_origin_access_control" "s3" {
 # --------------------------------------------------
 
 resource "aws_cloudfront_distribution" "website" {
-  enabled             = true
+  enabled             = false
   comment             = "${var.project_name} private S3 website"
   default_root_object = "index.html"
   price_class         = "PriceClass_200"
